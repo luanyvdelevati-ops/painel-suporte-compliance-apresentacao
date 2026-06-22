@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Apresentação do Suporte | Compliance</title>
+<style>
+:root{--navy:#073B4C;--teal:#0F8B8D;--mint:#E7F6F2;--gold:#F4A261;--gray:#5D6970;--light:#F7FAFC;--border:#DDE7EC;--red:#E76F51;--green:#2A9D8F}*{box-sizing:border-box}body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:#edf3f7;color:#1f2d34}.page{width:1120px;margin:24px auto;background:white;border-radius:22px;box-shadow:0 18px 50px rgba(7,59,76,.16);overflow:hidden}.hero{background:linear-gradient(135deg,var(--navy),#0B5B68 58%,var(--teal));color:white;padding:38px 52px 34px;position:relative}.brand{display:flex;gap:14px;align-items:center;margin-bottom:28px}.brand-logo{width:246px;height:auto;display:block}.hero h1{font-size:40px;line-height:1.07;margin:0 0 14px;max-width:860px}.hero p{font-size:17.5px;line-height:1.5;margin:0;max-width:920px;color:#E9FBFF}.badge{display:inline-flex;margin-top:22px;padding:10px 16px;border-radius:999px;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.28);font-weight:600}.content{padding:38px 52px}.section{margin-bottom:32px}.section h2{font-size:25px;margin:0 0 14px;color:var(--navy);display:flex;align-items:center;gap:10px}.section h2:before{content:"";display:block;width:9px;height:28px;border-radius:6px;background:var(--teal)}.lead{font-size:16.5px;line-height:1.56;color:#42515a;margin:0 0 18px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--border);border-radius:18px;padding:21px;background:linear-gradient(180deg,#fff,#fbfdfe)}.card h3{margin:0 0 10px;font-size:21px;color:var(--navy)}.card p,.box p{line-height:1.5;color:#42515a;margin:0}.tag{display:inline-block;font-size:12px;text-transform:uppercase;letter-spacing:.08em;font-weight:800;color:white;background:var(--teal);border-radius:999px;padding:6px 10px;margin-bottom:12px}.card ul,.checklist{margin:10px 0 0;padding-left:18px;color:#42515a;line-height:1.55}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}.box{border-radius:18px;padding:22px;background:var(--mint);border:1px solid #cfeae4}.box.white{background:white}.box h3{margin:0 0 10px;color:var(--navy)}.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.step{padding:17px;border-radius:16px;background:#f8fbfc;border:1px solid var(--border);text-align:center}.step strong{display:block;color:var(--navy);font-size:15px;margin-bottom:6px}.step span{color:#52636c;font-size:13px;line-height:1.35}.notice{border-left:6px solid var(--gold);background:#FFF6E8;border-radius:14px;padding:18px 20px;color:#4e3a1d;line-height:1.55}.modules{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.module{border:1px dashed #a7c7cf;border-radius:12px;padding:10px 40px 10px 12px;background:#fbfdfe;color:#31444d;min-height:42px;position:relative}.module[contenteditable="true"]{outline:none}.module[contenteditable="true"]:focus{border-style:solid;border-color:var(--teal);box-shadow:0 0 0 3px rgba(15,139,141,.12)}.remove-module{position:absolute;right:7px;top:7px;width:26px;height:26px;border:0;border-radius:50%;background:#e9f2f5;color:#073B4C;font-weight:900;cursor:pointer}.remove-module:hover{background:#ffe2d8;color:#b3422c}.module.empty{display:none}.toolbar{display:flex;gap:12px;flex-wrap:wrap;margin-top:15px}.btn{border:0;border-radius:12px;padding:11px 15px;font-weight:700;cursor:pointer;background:var(--navy);color:white}.btn.secondary{background:var(--teal)}.btn.light{background:#e9f2f5;color:var(--navy)}table{width:100%;border-collapse:collapse;border-radius:14px;overflow:hidden;border:1px solid var(--border)}th{background:var(--navy);color:white;text-align:left;font-size:12.5px;padding:11px}td{padding:10px;border-top:1px solid var(--border);font-size:12.5px;color:#3d4d55;vertical-align:top}tr:nth-child(even)td{background:#fafcfd}.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.info-card{border:1px solid var(--border);background:#fff;border-radius:16px;padding:17px}.info-card strong{display:block;color:var(--navy);margin-bottom:7px}.info-card span{font-size:13.5px;color:#52636c;line-height:1.45}.footer{padding:22px 52px;background:#f6fafb;border-top:1px solid var(--border);display:flex;justify-content:space-between;gap:20px;color:#52636c;font-size:13px}.editable{background:#fff9e9;border-bottom:2px solid var(--gold);padding:0 4px;border-radius:4px;color:#073B4C}.hero .editable{color:#073B4C}.print-note{font-size:13px;color:#607078;margin-top:8px}.admin-panel{background:#eef8f8;border:1px solid #bfe0df;border-radius:16px;padding:15px;margin-top:14px}.admin-panel strong{color:var(--navy)}
+.lock-screen{position:fixed;inset:0;z-index:9999;background:linear-gradient(135deg,#073B4C,#0F8B8D);display:flex;align-items:center;justify-content:center;padding:24px}.lock-card{width:min(460px,100%);background:#fff;border-radius:22px;padding:30px;box-shadow:0 24px 70px rgba(0,0,0,.28);text-align:left}.lock-card h1{margin:0 0 10px;color:#073B4C;font-size:28px}.lock-card p{margin:0 0 18px;color:#52636c;line-height:1.45}.lock-card input{width:100%;border:1px solid #DDE7EC;border-radius:12px;padding:13px 14px;font-size:16px;margin-bottom:12px}.lock-card button{width:100%;border:0;border-radius:12px;padding:13px 14px;background:#073B4C;color:white;font-weight:800;cursor:pointer}.lock-error{display:none;margin-top:12px;color:#b3422c;font-weight:700}.locked .page{display:none}.sheet-panel{border:1px solid var(--border);border-radius:18px;background:#fbfdfe;padding:18px;margin-top:16px}.form-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.form-grid input,.form-grid select{width:100%;border:1px solid var(--border);border-radius:10px;padding:10px;font-family:inherit}.mini-label{font-size:12px;font-weight:800;color:#52636c;margin-bottom:5px;display:block}.module-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+@media print{.lock-screen{display:none!important}body{background:white}.page{width:auto;margin:0;box-shadow:none;border-radius:0}.toolbar,.print-note,.remove-module,.admin-panel{display:none!important}.hero{padding:28px 38px}.content{padding:28px 38px}.section{break-inside:avoid}.card,.box,.notice,.info-card{break-inside:avoid}.footer{padding:18px 38px}.cards{gap:12px}.page{overflow:visible}.modules{grid-template-columns:repeat(3,1fr)}}@media(max-width:900px){.page{width:auto;margin:0;border-radius:0}.cards,.grid2,.flow,.modules,.info-grid{grid-template-columns:1fr}.content,.hero,.footer{padding:28px}.hero h1{font-size:32px}.brand-logo{width:210px}}
+</style>
+</head>
+<body class="locked">
+<div class="lock-screen" id="lockScreen"><div class="lock-card"><h1>Área restrita</h1><p>Informe a senha para acessar o material de suporte Compliance.</p><input type="password" id="passwordInput" placeholder="Senha de acesso" onkeydown="if(event.key==='Enter') unlockPage()"><button onclick="unlockPage()">Acessar material</button><div class="lock-error" id="lockError">Senha incorreta. Verifique e tente novamente.</div><p style="font-size:12px;margin-top:14px;color:#7a8990">Senha padrão: <strong>Compliance@2026</strong>. Você pode alterar no código antes de publicar.</p></div></div>
+<div class="page">
+<header class="hero">
+  <div class="brand" aria-label="Compliance Soluções">
+    <svg class="brand-logo" viewBox="0 0 620 104" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Compliance Soluções">
+      <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2A9D8F"/><stop offset="1" stop-color="#0F8B8D"/></linearGradient></defs>
+      <rect x="1" y="8" width="88" height="88" rx="18" fill="#fff" opacity=".98"/>
+      <path d="M45 22 72 37v30L45 82 18 67V37z" fill="url(#g)"/>
+      <path d="M34 53.5c0-9.6 7.3-17.2 17.1-17.2 5.8 0 10.4 2.4 13.4 6.3l-7.2 5.4c-1.5-2-3.5-3.2-6.1-3.2-4.5 0-7.5 3.7-7.5 8.7 0 5.1 3 8.8 7.5 8.8 2.9 0 4.8-1.3 6.5-3.5l7.2 5.1c-3.1 4.2-7.6 6.9-14 6.9-9.5 0-16.9-7.2-16.9-17.3z" fill="#fff"/>
+      <text x="108" y="48" font-family="Segoe UI,Arial,sans-serif" font-size="32" font-weight="800" fill="#fff">Compliance</text>
+      <text x="109" y="75" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" letter-spacing="5" fill="#C9F4F3">SOLUÇÕES</text>
+    </svg>
+  </div>
+  <h1>Modelo de Atendimento e Governança de Suporte</h1>
+  <p>Este material apresenta a estrutura de atendimento N1, N2 e N3, as regras de classificação dos tickets, o faturamento de horas de suporte e o modelo de cadastro de usuários autorizados.</p>
+  <div class="badge">Cliente: <span class="editable" contenteditable="true">preencher nome do cliente</span></div>
+</header>
+<main class="content">
+<section class="section">
+  <h2>Escopo de atendimento</h2>
+  <p class="lead">O suporte atuará somente nos módulos abaixo, conforme escopo contratual definido com o cliente. Antes de exportar o PDF, remova os módulos que não fazem parte do contrato e mantenha apenas o que será atendido pelo suporte.</p>
+  <div class="modules" id="modules">
+    <div class="module" contenteditable="true">Mensageria NFSe<button class="remove-module" contenteditable="false" onclick="removeModule(this)" title="Remover módulo">×</button></div>
+    <div class="module" contenteditable="true">Mensageria NFe<button class="remove-module" contenteditable="false" onclick="removeModule(this)" title="Remover módulo">×</button></div>
+    <div class="module" contenteditable="true">Captura NFSe<button class="remove-module" contenteditable="false" onclick="removeModule(this)" title="Remover módulo">×</button></div>
+    <div class="module" contenteditable="true">Captura NFe<button class="remove-module" contenteditable="false" onclick="removeModule(this)" title="Remover módulo">×</button></div>
+    <div class="module" contenteditable="true">ISS Tomados<button class="remove-module" contenteditable="false" onclick="removeModule(this)" title="Remover módulo">×</button></div>
+    <div class="module" contenteditable="true">Reinf<button class="remove-module" contenteditable="false" onclick="removeModule(this)" title="Remover módulo">×</button></div>
+    <div class="module" contenteditable="true">EFD Contribuições<button class="remove-module" contenteditable="false" onclick="removeModule(this)" title="Remover módulo">×</button></div>
+    <div class="module" contenteditable="true">EFD ICMS/IPI<button class="remove-module" contenteditable="false" onclick="removeModule(this)" title="Remover módulo">×</button></div>
+    <div class="module" contenteditable="true">ECD<button class="remove-module" contenteditable="false" onclick="removeModule(this)" title="Remover módulo">×</button></div>
+    <div class="module" contenteditable="true">ECF<button class="remove-module" contenteditable="false" onclick="removeModule(this)" title="Remover módulo">×</button></div>
+    <div class="module" contenteditable="true">MIT<button class="remove-module" contenteditable="false" onclick="removeModule(this)" title="Remover módulo">×</button></div>
+    <div class="module" contenteditable="true">Reforma Tributária<button class="remove-module" contenteditable="false" onclick="removeModule(this)" title="Remover módulo">×</button></div>
+  </div>
+  <div class="admin-panel"><strong>Como usar:</strong> clique no “×” para excluir módulos que não serão atendidos. Clique no texto para renomear. Use “Adicionar módulo” para incluir algum item específico do cliente.</div>
+  <div class="toolbar"><button class="btn light" onclick="addModule()">+ adicionar módulo</button><button class="btn light" onclick="clearModules()">remover todos os módulos</button><button class="btn light" onclick="window.print()">Exportar PDF</button></div>
+</section>
+<section class="section">
+  <h2>Níveis de suporte</h2>
+  <div class="cards">
+    <div class="card"><span class="tag">N1</span><h3>Orientação e triagem</h3><p>Atendimento inicial, análise de contexto, dúvidas operacionais, orientação de uso, validações básicas e direcionamento do chamado.</p><ul><li>Dúvidas funcionais</li><li>Apoio em parametrizações já previstas</li><li>Conferência inicial de evidências</li><li>Classificação preliminar do ticket</li></ul></div>
+    <div class="card"><span class="tag">N2</span><h3>Análise funcional/técnica</h3><p>Atuação especializada para investigação, análise de dados, execução assistida de rotinas, relatórios, scripts e apoio em inconsistências operacionais.</p><ul><li>Análise de XML, integrações e retornos</li><li>Relatórios e evidências técnicas</li><li>Scripts e ajustes operacionais autorizados</li><li>Causa raiz funcional/técnica</li></ul></div>
+    <div class="card"><span class="tag">N3</span><h3>Produto e desenvolvimento</h3><p>Encaminhamento para produto/desenvolvimento quando identificada necessidade de correção sistêmica, melhoria, patch ou alteração estrutural.</p><ul><li>Bugs de produto</li><li>Melhorias evolutivas</li><li>Correções em patch</li><li>Avaliação de viabilidade técnica</li></ul></div>
+  </div>
+</section>
+<section class="section">
+  <h2>Informações necessárias para abertura do ticket</h2>
+  <p class="lead">Para reduzir retrabalho e acelerar a análise, todo chamado deve ser aberto com as informações mínimas abaixo. A ausência de evidências pode impedir a triagem adequada e gerar solicitação de complemento ao usuário.</p>
+  <div class="info-grid">
+    <div class="info-card"><strong>Ambiente</strong><span>Informar se o cenário ocorre em PRD, HML ou outro ambiente, incluindo empresa, filial, CNPJ e usuário impactado.</span></div>
+    <div class="info-card"><strong>Módulo e funcionalidade</strong><span>Indicar o módulo contratado, tela, rotina, relatório, integração, município/provedor ou processo relacionado.</span></div>
+    <div class="info-card"><strong>Descrição objetiva</strong><span>Explicar o que foi realizado, qual era o resultado esperado e qual foi o comportamento apresentado pelo sistema.</span></div>
+    <div class="info-card"><strong>Evidências</strong><span>Anexar prints, vídeos, logs, XMLs, PDFs, número da nota, lote/RPS, mensagem de erro e horário aproximado da ocorrência.</span></div>
+    <div class="info-card"><strong>Impacto e urgência</strong><span>Informar se há impacto em emissão, fechamento fiscal/contábil, prazo legal, operação parada ou volumetria afetada.</span></div>
+    <div class="info-card"><strong>Recorrência</strong><span>Indicar se ocorreu uma única vez ou se é recorrente, desde quando ocorre e se há exemplos de sucesso para comparação.</span></div>
+  </div>
+  <table style="margin-top:16px"><thead><tr><th>Tipo de chamado</th><th>Informações recomendadas</th></tr></thead><tbody><tr><td>NFSe/NFe</td><td>Número da nota, RPS/lote, município, provedor, CNPJ, XML de envio/retorno, print da rejeição e data/hora da tentativa.</td></tr><tr><td>Captura</td><td>CNPJ, período, chave da nota, portal/origem, certificado utilizado, evidência do documento disponível no órgão e retorno no Compliance.</td></tr><tr><td>Escrituração/Relatórios</td><td>Período, empresa/filial, bloco/registro, tela/relatório, arquivo gerado, erro apresentado e regra de negócio esperada.</td></tr><tr><td>Integração</td><td>Origem ERP, payload/XML/arquivo, protocolo, fila/diretório, data/hora, retorno recebido e evidência do dado enviado pelo ERP.</td></tr></tbody></table>
+</section>
+<section class="section">
+  <h2>Classificação dos chamados</h2>
+  <div class="notice"><strong>Importante:</strong> o usuário poderá abrir o chamado indicando uma classificação inicial. Após a análise do consultor, essa classificação poderá ser alterada para refletir corretamente a natureza do atendimento, o nível de suporte envolvido e a responsabilidade aplicável.</div>
+  <div class="flow" style="margin-top:16px"><div class="step"><strong>1. Abertura</strong><span>Usuário registra solicitação e classifica o chamado.</span></div><div class="step"><strong>2. Triagem N1</strong><span>Suporte valida evidências, impacto e escopo.</span></div><div class="step"><strong>3. Reclassificação</strong><span>Consultor ajusta categoria, se necessário.</span></div><div class="step"><strong>4. Atendimento</strong><span>N1, N2 ou N3 atua conforme complexidade.</span></div><div class="step"><strong>5. Encerramento</strong><span>Cliente valida retorno e aprova horas quando aplicável.</span></div></div>
+</section>
+<section class="section">
+  <h2>Faturamento de horas N1 e N2</h2>
+  <div class="grid2"><div class="box"><h3>Horas faturáveis</h3><p>As horas de suporte N1 e N2 são faturadas quando vinculadas a atendimentos de orientação, análise, investigação, execução assistida, relatórios, scripts, parametrizações ou demais solicitações atendidas pelo suporte dentro do escopo contratado.</p></div><div class="box white"><h3>Aprovação do cliente</h3><p>Os tickets com apontamento de horas devem ser acompanhados e aprovados pelos usuários autorizados. Por isso, o cliente deverá indicar previamente quem pode abrir chamados e quem pode aprovar tickets/horas.</p></div></div>
+  <table style="margin-top:16px"><thead><tr><th>Tipo</th><th>Quando ocorre</th><th>Tratativa</th></tr></thead><tbody><tr><td>N1</td><td>Dúvidas, orientações, triagem, conferência inicial e apoio operacional.</td><td>Atendimento e apontamento conforme tempo dedicado.</td></tr><tr><td>N2</td><td>Análises técnicas/funcionais, relatórios, scripts, investigação e causa raiz.</td><td>Atendimento especializado com evidência do trabalho realizado.</td></tr><tr><td>N3</td><td>Bug de produto, melhoria ou necessidade de correção sistêmica.</td><td>Encaminhamento para produto/desenvolvimento; regra de faturamento conforme contrato/escopo.</td></tr></tbody></table>
+</section>
+<section class="section">
+  <h2>Cadastro de usuários autorizados</h2>
+  <p class="lead">O cliente poderá preencher os usuários diretamente nesta página e baixar o arquivo para envio à Compliance. Os módulos autorizados serão preenchidos automaticamente com os módulos que permanecerem no escopo acima.</p>
+  <div class="sheet-panel">
+    <div class="form-grid">
+      <div><label class="mini-label">Cliente</label><input id="uCliente" placeholder="Nome do cliente"></div>
+      <div><label class="mini-label">Nome do usuário</label><input id="uNome" placeholder="Nome completo"></div>
+      <div><label class="mini-label">E-mail</label><input id="uEmail" placeholder="usuario@cliente.com.br"></div>
+      <div><label class="mini-label">Área</label><input id="uArea" placeholder="Fiscal, Contábil, TI..."></div>
+      <div><label class="mini-label">Perfil</label><select id="uPerfil"><option>Solicitante</option><option>Aprovador</option><option>Solicitante e Aprovador</option><option>Consulta</option></select></div>
+      <div><label class="mini-label">Abre chamados?</label><select id="uAbre"><option>Sim</option><option>Não</option></select></div>
+      <div><label class="mini-label">Aprova tickets/horas?</label><select id="uAprova"><option>Não</option><option>Sim</option></select></div>
+      <div><label class="mini-label">Observação</label><input id="uObs" placeholder="Opcional"></div>
+    </div>
+    <div class="toolbar"><button class="btn secondary" onclick="addUserRow()">Adicionar usuário</button><button class="btn" onclick="downloadXls()">Baixar planilha preenchida (.xls)</button><button class="btn light" onclick="downloadBlankXls()">Baixar modelo em branco</button><button class="btn light" onclick="clearUsers()">Limpar usuários</button></div>
+  </div>
+  <table id="modelTable" style="margin-top:16px"><thead><tr><th>Cliente</th><th>Nome do usuário</th><th>E-mail</th><th>Área</th><th>Perfil</th><th>Módulos autorizados</th><th>Abre chamados?</th><th>Aprova tickets/horas?</th><th>Observação</th></tr></thead><tbody><tr><td colspan="9">Nenhum usuário inserido ainda. Use o formulário acima ou baixe o modelo em branco.</td></tr></tbody></table>
+  <div class="print-note">Após o preenchimento, a planilha deverá ser encaminhada por e-mail ao responsável da Compliance.</div>
+</section>
+</main>
+<footer class="footer"><div>Compliance Soluções | Suporte e Sustentação</div><div>Documento editável em HTML para apresentação e exportação em PDF</div></footer>
+</div>
+<script>
+const ACCESS_PASSWORD = 'Compliance@2026';
+function unlockPage(){
+ const input=document.getElementById('passwordInput');
+ const error=document.getElementById('lockError');
+ if((input.value||'').trim()===ACCESS_PASSWORD){document.body.classList.remove('locked');document.getElementById('lockScreen').style.display='none';sessionStorage.setItem('complianceSupportAccess','ok');}
+ else{error.style.display='block';input.focus();}
+}
+if(sessionStorage.getItem('complianceSupportAccess')==='ok'){document.addEventListener('DOMContentLoaded',()=>{document.body.classList.remove('locked');document.getElementById('lockScreen').style.display='none';});}
+function removeModule(btn){ const m=btn.closest('.module'); if(m) m.remove(); }
+function addModule(){const d=document.createElement('div');d.className='module';d.contentEditable='true';d.innerHTML='Novo módulo<button class="remove-module" contenteditable="false" onclick="removeModule(this)" title="Remover módulo">×</button>';document.getElementById('modules').appendChild(d);d.focus();}
+function clearModules(){ if(confirm('Remover todos os módulos exibidos no escopo?')) document.getElementById('modules').innerHTML=''; }
+function currentModules(){return [...document.querySelectorAll('#modules .module')].map(m=>{let text='';m.childNodes.forEach(n=>{if(n.nodeType===3) text+=n.textContent;});return text.trim();}).filter(Boolean).join(', ');}
+function cleanCell(s){return String(s||'').replace(/<[^>]*>/g,'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function ensureTbody(){return document.querySelector('#modelTable tbody');}
+function clearPlaceholder(){const tb=ensureTbody(); if(tb.rows.length===1 && tb.rows[0].cells.length===1) tb.innerHTML='';}
+function addUserRow(){
+ clearPlaceholder();
+ const vals=['uCliente','uNome','uEmail','uArea','uPerfil'].map(id=>document.getElementById(id).value.trim());
+ const modules=currentModules();
+ const abre=document.getElementById('uAbre').value;
+ const aprova=document.getElementById('uAprova').value;
+ const obs=document.getElementById('uObs').value.trim();
+ if(!vals[1] || !vals[2]){alert('Preencha pelo menos nome do usuário e e-mail.');return;}
+ const tr=document.createElement('tr');
+ [...vals,modules,abre,aprova,obs].forEach(v=>{const td=document.createElement('td');td.textContent=v;tr.appendChild(td);});
+ ensureTbody().appendChild(tr);
+ ['uNome','uEmail','uArea','uObs'].forEach(id=>document.getElementById(id).value='');
+ document.getElementById('uNome').focus();
+}
+function clearUsers(){const tb=ensureTbody();tb.innerHTML='<tr><td colspan="9">Nenhum usuário inserido ainda. Use o formulário acima ou baixe o modelo em branco.</td></tr>';}
+function buildWorkbookHtml(blank=false){
+ const headers=['Cliente','Nome do usuário','E-mail','Área/Departamento','Perfil','Módulos autorizados','Pode abrir chamados?','Pode aprovar tickets/horas?','Observação'];
+ let rows=[];
+ if(!blank){
+  document.querySelectorAll('#modelTable tbody tr').forEach(tr=>{ if(tr.cells.length===9) rows.push([...tr.cells].map(td=>td.textContent.trim())); });
+ }
+ if(blank || rows.length===0){ for(let i=0;i<25;i++) rows.push(['','','','','Solicitante',currentModules(),'Sim','Não','']); }
+ let html='<html><head><meta charset="UTF-8"></head><body><table border="1"><tr>'+headers.map(h=>'<th>'+cleanCell(h)+'</th>').join('')+'</tr>';
+ rows.forEach(r=>{html+='<tr>'+r.map(c=>'<td>'+cleanCell(c)+'</td>').join('')+'</tr>'});
+ html+='</table><br><table border="1"><tr><th>Orientações para abertura de tickets</th></tr>';
+ ['Ambiente: PRD, HML ou outro, com empresa, filial, CNPJ e usuário impactado.','Módulo e funcionalidade: tela, rotina, relatório, integração, município/provedor ou processo relacionado.','Descrição objetiva: o que foi feito, resultado esperado e comportamento apresentado.','Evidências: prints, vídeos, logs, XMLs, PDFs, número da nota, lote/RPS, mensagem de erro e horário aproximado.','Impacto e urgência: emissão, fechamento fiscal/contábil, prazo legal, operação parada ou volumetria afetada.','A classificação indicada pelo usuário é preliminar e poderá ser alterada após análise do consultor.'].forEach(x=>html+='<tr><td>'+cleanCell(x)+'</td></tr>');
+ html+='</table></body></html>'; return html;
+}
+function downloadFile(html,name){const blob=new Blob([html],{type:'application/vnd.ms-excel;charset=utf-8'}); const url=URL.createObjectURL(blob); const a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();document.body.removeChild(a);URL.revokeObjectURL(url);}
+function downloadXls(){downloadFile(buildWorkbookHtml(false),'cadastro_usuarios_suporte_compliance.xls');}
+function downloadBlankXls(){downloadFile(buildWorkbookHtml(true),'modelo_cadastro_usuarios_suporte_compliance.xls');}
+</script>
+</body>
+</html>
